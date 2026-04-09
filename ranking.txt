@@ -1,0 +1,5 @@
+Jogador;2440
+Jogador;2000
+Jogador;1970
+tgg;1320
+raf;310
